@@ -38,5 +38,16 @@ public class StrukBelanja {
         int subtotal3 = harga3 * jumlah3;
         int total = subtotal1 + subtotal2 + subtotal3;
         int kembalian = uangDibayar - total;
+
+        // Tampilkan struk
+        System.out.println();
+        System.out.println("===== STRUK BELANJA =====");
+        System.out.println(nama1 + "  " + jumlah1 + " x " + harga1 + " = " + subtotal1);
+        System.out.println(nama2 + "  " + jumlah2 + " x " + harga2 + " = " + subtotal2);
+        System.out.println(nama3 + "  " + jumlah3 + " x " + harga3 + " = " + subtotal3);
+        System.out.println("-------------------------");
+        System.out.println("Total belanja  = " + total);
+        System.out.println("Uang dibayar   = " + uangDibayar);
+        System.out.println("Kembalian      = " + kembalian);
     }
 }
