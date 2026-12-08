@@ -1,0 +1,31 @@
+import java.util.Scanner;
+
+public class StrukBelanja {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        // Input barang 1
+        System.out.print("Nama barang 1  : ");
+        String nama1 = input.nextLine();
+        System.out.print("Harga satuan   : ");
+        int harga1 = Integer.parseInt(input.nextLine());
+        System.out.print("Jumlah         : ");
+        int jumlah1 = Integer.parseInt(input.nextLine());
+
+        // Input barang 2
+        System.out.print("Nama barang 2  : ");
+        String nama2 = input.nextLine();
+        System.out.print("Harga satuan   : ");
+        int harga2 = Integer.parseInt(input.nextLine());
+        System.out.print("Jumlah         : ");
+        int jumlah2 = Integer.parseInt(input.nextLine());
+
+        // Input barang 3
+        System.out.print("Nama barang 3  : ");
+        String nama3 = input.nextLine();
+        System.out.print("Harga satuan   : ");
+        int harga3 = Integer.parseInt(input.nextLine());
+        System.out.print("Jumlah         : ");
+        int jumlah3 = Integer.parseInt(input.nextLine());
+    }
+}
