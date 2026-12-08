@@ -27,5 +27,16 @@ public class StrukBelanja {
         int harga3 = Integer.parseInt(input.nextLine());
         System.out.print("Jumlah         : ");
         int jumlah3 = Integer.parseInt(input.nextLine());
+
+        // Input uang dibayar
+        System.out.print("Uang dibayar   : ");
+        int uangDibayar = Integer.parseInt(input.nextLine());
+
+        // Perhitungan
+        int subtotal1 = harga1 * jumlah1;
+        int subtotal2 = harga2 * jumlah2;
+        int subtotal3 = harga3 * jumlah3;
+        int total = subtotal1 + subtotal2 + subtotal3;
+        int kembalian = uangDibayar - total;
     }
 }
